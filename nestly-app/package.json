@@ -19,6 +19,7 @@
     "@react-navigation/native-stack": "^6.9.26",
     "@supabase/supabase-js": "^2.45.0",
     "@tanstack/react-query": "^5.105.0",
+    "@vercel/analytics": "^2.0.1",
     "expo": "~51.0.0",
     "expo-auth-session": "~5.5.2",
     "expo-clipboard": "~6.0.3",
