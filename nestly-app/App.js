@@ -2,6 +2,7 @@ import React from "react";
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { Analytics } from "@vercel/analytics/react";
 import { AuthProvider } from "./src/context/AuthContext";
 import AppNavigator from "./src/navigation/AppNavigator";
 
@@ -25,6 +26,7 @@ export default function App() {
         <AuthProvider>
           <StatusBar style="dark" />
           <AppNavigator />
+          <Analytics />
         </AuthProvider>
       </QueryClientProvider>
     </SafeAreaProvider>
